@@ -1,4 +1,4 @@
-# Karpenter Node Pool Terraform Module
+# Cloud-Cost-Optimization-Program
 
 This Terraform module creates Karpenter node pools and associated resources using Helm.
 
@@ -67,10 +67,3 @@ tag_value = "Cluster_name"
 
 This module does not have any outputs.
 
-##### Providers
-
-- [aws ](https://registry.terraform.io/providers/hashicorp/aws)(hashicorp/aws) `>= 4.19.0`
-- [helm ](https://registry.terraform.io/providers/hashicorp/helm)(hashicorp/helm) `>= 2.6.0`
-- [http](https://registry.terraform.io/providers/hashicorp/http)
-- [kubernetes ](https://registry.terraform.io/providers/hashicorp/kubernetes)(hashicorp/kubernetes) `>= 2.16.0`
-- [utils ](https://registry.terraform.io/providers/cloudposse/utils)(cloudposse/utils) `>= 0.17.0`
